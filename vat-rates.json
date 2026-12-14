@@ -373,6 +373,14 @@
     ],
     "LT": [
       {
+        "effective_from": "2026-01-01",
+        "rates": {
+          "reduced1": 5,
+          "reduced2": 12,
+          "standard": 21
+        }
+      },
+      {
         "effective_from": "0000-01-01",
         "rates": {
           "reduced1": 5,
