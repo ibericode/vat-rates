@@ -96,6 +96,15 @@
     ],
     "MT": [
       {
+        "effective_from": "2024-01-01",
+        "rates": {
+          "reduced1": 5,
+          "reduced2": 7,
+          "standard": 18,
+          "parking": 12
+        }
+      },
+      {
         "effective_from": "0000-01-01",
         "rates": {
           "reduced1": 5,
@@ -214,6 +223,15 @@
       }
     ],
     "CY": [
+      {
+        "effective_from": "2023-07-21",
+        "rates": {
+          "super_reduced": 3,
+          "reduced1": 5,
+          "reduced2": 9,
+          "standard": 19
+        }
+      },
       {
         "effective_from": "0000-01-01",
         "rates": {
@@ -573,6 +591,27 @@
     ],
     "PT": [
       {
+        "effective_from": "2021-07-01",
+        "rates": {
+          "reduced1": 6,
+          "reduced2": 13,
+          "standard": 23,
+          "parking": 13
+        },
+        "exceptions": [
+          {
+            "name": "Madeira",
+            "postcode": "9[0-4]\\d{2,}",
+            "standard": 22
+          },
+          {
+            "name": "Azores",
+            "postcode": "9[5-9]\\d{2,}",
+            "standard": 16
+          }
+        ]
+      },
+      {
         "effective_from": "0000-01-01",
         "rates": {
           "reduced1": 6,
@@ -595,6 +634,28 @@
       }
     ],
     "AT": [
+      {
+        "effective_from": "2026-07-01",
+        "rates": {
+          "super_reduced": 4.9,
+          "reduced1": 10,
+          "reduced2": 13,
+          "standard": 20,
+          "parking": 13
+        },
+        "exceptions": [
+          {
+            "name": "Jungholz",
+            "postcode": "6691",
+            "standard": 19
+          },
+          {
+            "name": "Mittelberg",
+            "postcode": "699[123]",
+            "standard": 19
+          }
+        ]
+      },
       {
         "effective_from": "2016-01-01",
         "rates": {
