@@ -4,11 +4,36 @@
   "items": {
     "ES": [
       {
-        "effective_from": "0000-01-01",
+        "effective_from": "2012-09-01",
         "rates": {
           "super_reduced": 4,
           "reduced": 10,
           "standard": 21
+        },
+        "exceptions": [
+          {
+            "name": "Canary Islands",
+            "postcode": "(35\\d{3}|38\\d{3})",
+            "standard": 0
+          },
+          {
+            "name": "Ceuta",
+            "postcode": "(5100[1-5]|5107[0-1]|51081)",
+            "standard": 0
+          },
+          {
+            "name": "Melilla",
+            "postcode": "(5200[0-6]|5207[0-1]|52081)",
+            "standard": 0
+          }
+        ]
+      },
+      {
+        "effective_from": "0000-01-01",
+        "rates": {
+          "super_reduced": 4,
+          "reduced": 8,
+          "standard": 18
         },
         "exceptions": [
           {
@@ -50,11 +75,25 @@
     ],
     "LV": [
       {
-        "effective_from": "0000-01-01",
+        "effective_from": "2018-01-01",
         "rates": {
           "reduced1": 5,
           "reduced2": 12,
           "standard": 21
+        }
+      },
+      {
+        "effective_from": "2012-07-01",
+        "rates": {
+          "reduced": 12,
+          "standard": 21
+        }
+      },
+      {
+        "effective_from": "0000-01-01",
+        "rates": {
+          "reduced": 12,
+          "standard": 22
         }
       }
     ],
@@ -81,16 +120,30 @@
       {
         "effective_from": "2024-01-01",
         "rates": {
-            "reduced": 12,
-            "standard": 21
+          "reduced": 12,
+          "standard": 21
+        }
+      },
+      {
+        "effective_from": "2015-01-01",
+        "rates": {
+          "reduced1": 10,
+          "reduced2": 15,
+          "standard": 21
+        }
+      },
+      {
+        "effective_from": "2013-01-01",
+        "rates": {
+          "reduced": 15,
+          "standard": 21
         }
       },
       {
         "effective_from": "0000-01-01",
         "rates": {
-          "reduced1": 10,
-          "reduced2": 15,
-          "standard": 21
+          "reduced": 14,
+          "standard": 20
         }
       }
     ],
@@ -106,7 +159,7 @@
     ],
     "IT": [
       {
-        "effective_from": "0000-01-01",
+        "effective_from": "2016-01-01",
         "rates": {
           "super_reduced": 4,
           "reduced1": 5,
@@ -125,15 +178,69 @@
             "standard": 0
           }
         ]
+      },
+      {
+        "effective_from": "2013-10-01",
+        "rates": {
+          "super_reduced": 4,
+          "reduced": 10,
+          "standard": 22
+        },
+        "exceptions": [
+          {
+            "name": "Campione d'Italia",
+            "postcode": "22061",
+            "standard": 0
+          },
+          {
+            "name": "Livigno",
+            "postcode": "23041",
+            "standard": 0
+          }
+        ]
+      },
+      {
+        "effective_from": "0000-01-01",
+        "rates": {
+          "super_reduced": 4,
+          "reduced": 10,
+          "standard": 21
+        },
+        "exceptions": [
+          {
+            "name": "Campione d'Italia",
+            "postcode": "22061",
+            "standard": 0
+          },
+          {
+            "name": "Livigno",
+            "postcode": "23041",
+            "standard": 0
+          }
+        ]
       }
     ],
     "SI": [
       {
-        "effective_from": "0000-01-01",
+        "effective_from": "2020-01-01",
         "rates": {
           "reduced1": 5,
           "reduced2": 9.5,
           "standard": 22
+        }
+      },
+      {
+        "effective_from": "2013-07-01",
+        "rates": {
+          "reduced": 9.5,
+          "standard": 22
+        }
+      },
+      {
+        "effective_from": "0000-01-01",
+        "rates": {
+          "reduced": 8.5,
+          "standard": 20
         }
       }
     ],
@@ -205,21 +312,53 @@
         }
       },
       {
-        "effective_from": "0000-01-01",
+        "effective_from": "2013-01-01",
         "rates": {
           "reduced1": 10,
           "reduced2": 14,
           "standard": 24
         }
+      },
+      {
+        "effective_from": "0000-01-01",
+        "rates": {
+          "reduced1": 9,
+          "reduced2": 13,
+          "standard": 23
+        }
       }
     ],
     "CY": [
       {
-        "effective_from": "0000-01-01",
+        "effective_from": "2014-01-13",
         "rates": {
           "reduced1": 5,
           "reduced2": 9,
           "standard": 19
+        }
+      },
+      {
+        "effective_from": "2013-01-14",
+        "rates": {
+          "reduced1": 5,
+          "reduced2": 8,
+          "standard": 18
+        }
+      },
+      {
+        "effective_from": "2012-03-01",
+        "rates": {
+          "reduced1": 5,
+          "reduced2": 8,
+          "standard": 17
+        }
+      },
+      {
+        "effective_from": "0000-01-01",
+        "rates": {
+          "reduced1": 5,
+          "reduced2": 8,
+          "standard": 15
         }
       }
     ],
@@ -446,11 +585,33 @@
     ],
     "HR": [
       {
-        "effective_from": "0000-01-01",
+        "effective_from": "2014-01-01",
         "rates": {
           "reduced1": 5,
           "reduced2": 13,
           "standard": 25
+        }
+      },
+      {
+        "effective_from": "2013-01-01",
+        "rates": {
+          "reduced1": 5,
+          "reduced2": 10,
+          "standard": 25
+        }
+      },
+      {
+        "effective_from": "2012-03-01",
+        "rates": {
+          "reduced": 10,
+          "standard": 25
+        }
+      },
+      {
+        "effective_from": "0000-01-01",
+        "rates": {
+          "reduced": 10,
+          "standard": 23
         }
       }
     ],
